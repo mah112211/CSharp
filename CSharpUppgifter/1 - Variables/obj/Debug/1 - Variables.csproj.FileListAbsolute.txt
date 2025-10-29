@@ -1,0 +1,8 @@
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\bin\Debug\1 - Variables.exe.config
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\bin\Debug\1 - Variables.exe
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\bin\Debug\1 - Variables.pdb
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\obj\Debug\1 - Variables.csproj.AssemblyReference.cache
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\obj\Debug\1 - Variables.csproj.CoreCompileInputs.cache
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\obj\Debug\1 - Variables.exe
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\obj\Debug\1 - Variables.pdb
+C:\Users\AkrasYoussef\source\repos\1 - Variables\1 - Variables\obj\Debug\1 - Variables.exe.config

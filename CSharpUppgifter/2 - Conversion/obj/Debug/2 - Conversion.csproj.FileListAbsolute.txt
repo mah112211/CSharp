@@ -1,0 +1,8 @@
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\bin\Debug\2 - Conversion.exe.config
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\bin\Debug\2 - Conversion.exe
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\bin\Debug\2 - Conversion.pdb
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\obj\Debug\2 - Conversion.csproj.AssemblyReference.cache
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\obj\Debug\2 - Conversion.csproj.CoreCompileInputs.cache
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\obj\Debug\2 - Conversion.exe
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\obj\Debug\2 - Conversion.pdb
+C:\Users\AkrasYoussef\source\repos\2 - Conversion\2 - Conversion\obj\Debug\2 - Conversion.exe.config
